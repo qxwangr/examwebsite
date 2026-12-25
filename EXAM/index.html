@@ -21,11 +21,14 @@
           href="#contact">Contact</a>
       </nav>
       <div class="header-actions">
-        <a href="#products" aria-label="Browse product catalog"><img src="images/mdi_account-alert-outline.svg" alt="" width="28px"></a>
-        <a href="#contact" aria-label="Contact and account information"><img src="images/akar-icons_search.svg"
-            alt="" width="28px"></a>
-        <a href="#products" aria-label="Browse favorites"><img src="images/akar-icons_heart.svg" alt="" width="28px"></a>
-        <a href="#products" aria-label="Browse shop"><img src="images/ant-design_shopping-cart-outlined.svg" alt="" width="28px"></a>
+        <a href="#products" aria-label="Browse product catalog"><img src="images/mdi_account-alert-outline.svg" alt=""
+            width="28px"></a>
+        <a href="#contact" aria-label="Contact and account information"><img src="images/akar-icons_search.svg" alt=""
+            width="28px"></a>
+        <a href="#products" aria-label="Browse favorites"><img src="images/akar-icons_heart.svg" alt=""
+            width="28px"></a>
+        <a href="#products" aria-label="Browse shop"><img src="images/ant-design_shopping-cart-outlined.svg" alt=""
+            width="28px"></a>
       </div>
       <details class="mobile-menu">
         <summary aria-label="Open navigation"><span class="menu-icon"></span><span class="menu-word">Menu</span>
@@ -67,7 +70,8 @@
         </div>
         <div class="product-grid">
           <article class="product-card" id="product-1" tabindex="0">
-            <div class="product-image"><img src="images/Mask%20Group.png" alt="Furniture product photo"></div>
+            <div class="product-image"><img src="images/Mask%20Group.png" alt="Furniture product photo"><span
+                class="badge">-30%</span></div>
             <div class="product-info">
               <h3>Syttherine</h3>
               <p>Stylish cafe chair</p>
@@ -109,7 +113,8 @@
             </div>
           </article>
           <article class="product-card" id="product-3" tabindex="0">
-            <div class="product-image"><img src="images/Mask%20Group.png" alt="Furniture product photo"></div>
+            <div class="product-image"><img src="images/Mask%20Group.png" alt="Furniture product photo"><span
+                class="badge">-50%</span></div>
             <div class="product-info">
               <h3>Lolito</h3>
               <p>Luxury big sofa</p>
@@ -131,7 +136,7 @@
           </article>
           <article class="product-card" id="product-4" tabindex="0">
             <div class="product-image"><img src="images/scandinavian-interior-mockup-wall-decal-background%201.png"
-                alt="Furniture product photo"></div>
+                alt="Furniture product photo"><span class="badge new">New</span></div>
             <div class="product-info">
               <h3>Respira</h3>
               <p>Outdoor bar table and stool</p>
@@ -154,7 +159,7 @@
           <article class="product-card" id="product-5" tabindex="0">
             <div class="product-image"><img src="images/Mask%20Group-2.png" alt="Furniture product photo"></div>
             <div class="product-info">
-              <h3>Grilo</h3>
+              <h3>Grifo</h3>
               <p>Night lamp</p>
               <div class="price"><strong>Rp 1.500.000</strong></div>
             </div>
@@ -174,7 +179,7 @@
           </article>
           <article class="product-card" id="product-6" tabindex="0">
             <div class="product-image"><img src="images/scandinavian-interior-mockup-wall-decal-background%201.png"
-                alt="Furniture product photo"></div>
+                alt="Furniture product photo"><span class="badge new">New</span></div>
             <div class="product-info">
               <h3>Muggo</h3>
               <p>Small mug</p>
@@ -195,7 +200,8 @@
             </div>
           </article>
           <article class="product-card" id="product-7" tabindex="0">
-            <div class="product-image"><img src="images/Mask%20Group.png" alt="Furniture product photo"></div>
+            <div class="product-image"><img src="images/Mask%20Group.png" alt="Furniture product photo"><span
+                class="badge">-50%</span></div>
             <div class="product-info">
               <h3>Pingky</h3>
               <p>Cute bed set</p>
@@ -216,7 +222,8 @@
             </div>
           </article>
           <article class="product-card" id="product-8" tabindex="0">
-            <div class="product-image"><img src="images/Mask%20Group-2.png" alt="Furniture product photo"></div>
+            <div class="product-image"><img src="images/Mask%20Group-2.png" alt="Furniture product photo"><span
+                class="badge new">New</span></div>
             <div class="product-info">
               <h3>Potty</h3>
               <p>Minimalist flower pot</p>
@@ -246,7 +253,16 @@
             href="#gallery">Explore more</a>
         </div>
         <div class="room-gallery">
-          <figure><img src="images/Mask%20Group-2.png" alt="Inner Peace bedroom"></figure>
+          <figure class="featured-room">
+            <img src="images/Mask%20Group-2.png" alt="Inner Peace bedroom">
+            <figcaption class="room-caption">
+              <div>
+                <p class="room-type"><span>01</span><span class="room-line"></span>Bed Room</p>
+                <strong>Inner Peace</strong>
+              </div>
+              <a class="room-arrow" href="#gallery" aria-label="Explore room gallery">→</a>
+            </figcaption>
+          </figure>
           <figure><img src="images/Mask%20Group.png" alt="Bright dining room"></figure>
         </div>
       </section>

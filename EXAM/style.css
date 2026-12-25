@@ -46,7 +46,6 @@ img {
   align-items: center;
   font-size: 24px;
   font-weight: 700;
-  letter-spacing: -.8px;
 }
 
 .brand svg {
@@ -166,7 +165,7 @@ h1 {
 
 h2 {
   font-size: clamp(24px, 3vw, 42px);
-  line-height: 1.2;
+  line-height: 1.5;
   font-weight: 700;
 }
 
@@ -232,14 +231,15 @@ h2 {
   position: absolute;
   top: 12px;
   right: 12px;
-  width: 42px;
-  height: 42px;
+  width: 48px;
+  height: 48px;
   display: grid;
   place-items: center;
   border-radius: 50%;
   background: #e76b62;
   color: white;
-  font-size: 12px;
+  font-weight: 500;
+  font-size: 16px;
 }
 
 .badge.new {
@@ -253,6 +253,7 @@ h2 {
 .product-info h3 {
   font-size: clamp(17px, 1.9vw, 27px);
   line-height: 1.25;
+  font-weight: 600;
 }
 
 .product-info p {
@@ -1077,4 +1078,75 @@ footer a {
   .product-overlay {
     transition: none;
   }
+}
+
+/* Caption on the first inspiration image */
+.featured-room {
+  position: relative;
+}
+
+.room-caption {
+  position: absolute;
+  left: 6%;
+  bottom: 4%;
+  display: flex;
+  align-items: end;
+  padding: 0;
+  background: transparent;
+}
+
+.room-caption > div {
+  background: rgba(255, 255, 255, .86);
+  padding: clamp(12px, 2vw, 30px);
+}
+
+.room-type {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: clamp(11px, 1.2vw, 17px);
+  white-space: nowrap;
+  color: #555;
+}
+
+.room-line {
+  width: 22px;
+  height: 1px;
+  background: #777;
+}
+
+.room-caption strong {
+  display: block;
+  margin-top: 4px;
+  font-size: clamp(17px, 2.2vw, 32px);
+  line-height: 1.2;
+}
+
+.room-arrow {
+  display: grid;
+  place-items: center;
+  width: clamp(32px, 4vw, 58px);
+  aspect-ratio: 1;
+  background: var(--gold, #b88a26);
+  color: white;
+  font-size: 22px;
+}
+
+.room-arrow:hover,
+.room-arrow:focus-visible {
+  background: #90691b;
+}
+
+.product-image .badge {
+  top: 8%;
+  right: 8%;
+  width: clamp(26px, 3.4vw, 48px);
+  height: clamp(26px, 3.4vw, 48px);
+  font-size: clamp(9px, 1vw, 15px);
+  background: #e76b6b;
+  color: white;
+}
+
+.product-image .badge.new {
+  background: #28b8a5;
 }
