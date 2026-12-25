@@ -1,0 +1,379 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+button {
+    cursor: pointer;
+    background-color: transparent;
+    border: none;
+}
+
+.container {
+    margin: 0 auto;
+    max-width: 1100px;
+    /* border: 2px solid red; */
+}
+
+h1,
+h2,
+h3,
+h5,
+p,
+button,
+a {
+    font-family: "Work Sans", sans-serif;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    cursor: pointer;
+}
+
+.logo h1 {
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 40px;
+    line-height: 125%;
+    letter-spacing: 0px;
+    color: #212529;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px 0;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+    padding: 0 12px;
+}
+
+nav a {
+    text-decoration: none;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 125%;
+    letter-spacing: 0px;
+    color: #212529;
+}
+
+nav img {
+    display: none;
+}
+
+.section1 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.info {
+    max-width: 420px;
+    padding: 40px 0;
+}
+
+.text {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+
+    h3 {
+        font-weight: 700;
+        font-size: 16px;
+        line-height: 125%;
+        letter-spacing: 5px;
+        color: #212529;
+    }
+
+    h1 {
+        font-family: "Crimson Text", serif;
+        font-weight: 700;
+        font-size: 40px;
+        line-height: 125%;
+        color: #212529;
+    }
+
+    p {
+        font-weight: 400;
+        font-size: 15px;
+        line-height: 125%;
+        color: #212529BF;
+    }
+}
+
+.button_explore {
+    background-color: black;
+    color: white;
+    padding: 11px 48px;
+    border-radius: 5px;
+    margin-top: 25px;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 125%;
+}
+
+.image {
+    font-size: 0%;
+}
+
+.section2 {
+    margin: 60px auto;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.partnerstext {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 16px;
+    max-width: 411px;
+    text-align: center;
+
+    h5 {
+        font-weight: 700;
+        font-style: Bold;
+        font-size: 16px;
+        line-height: 125%;
+        letter-spacing: 5px;
+        color: #74C69D;
+    }
+
+    h2 {
+        font-family: "Crimson Text", serif;
+        font-weight: 700;
+        font-style: Bold;
+        font-size: 40px;
+        line-height: 125%;
+        color: black;
+    }
+
+    p {
+        font-weight: 400;
+        font-size: 20px;
+        line-height: 125%;
+        color: black;
+    }
+}
+
+.partnersimg {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    margin: 55px 0;
+}
+
+.button_learnmore {
+    background-color: black;
+    color: white;
+    padding: 11px 30px;
+    border-radius: 5px;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 125%;
+}
+
+.section3 {
+    display: flex;
+    align-items: center;
+    flex-direction: row-reverse;
+    margin: 60px auto;
+    justify-content: space-between;
+}
+
+.communication {
+    max-width: 470px;
+    padding: 88px 0;
+}
+
+.communication_text {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+
+    h2 {
+        font-family: "Crimson Text", serif;
+        font-weight: 700;
+        font-style: Bold;
+        font-size: 40px;
+        line-height: 125%;
+        color: #212529;
+    }
+
+    p {
+        font-weight: 400;
+        font-size: 15px;
+        line-height: 125%;
+        color: #21252980;
+    }
+}
+
+.section4 {
+    display: flex;
+    align-items: center;
+    margin: 60px auto;
+    justify-content: space-between;
+}
+
+.work {
+    max-width: 470px;
+    padding: 155px 0;
+}
+
+.work_text {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+
+    h2 {
+        font-family: "Crimson Text", serif;
+        font-weight: 700;
+        font-style: Bold;
+        font-size: 40px;
+        line-height: 125%;
+        color: #212529;
+    }
+
+    p {
+        font-weight: 400;
+        font-size: 15px;
+        line-height: 125%;
+        color: #21252980;
+    }
+}
+
+.section5 {
+    margin: 60px auto 0;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+
+.teamtext {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 16px;
+    max-width: 411px;
+    text-align: center;
+
+    h5 {
+        font-weight: 700;
+        font-style: Bold;
+        font-size: 16px;
+        line-height: 125%;
+        letter-spacing: 5px;
+        color: #74C69D;
+    }
+
+    h2 {
+        font-family: "Crimson Text", serif;
+        font-weight: 700;
+        font-style: Bold;
+        font-size: 40px;
+        line-height: 125%;
+        color: black;
+    }
+
+    p {
+        font-weight: 400;
+        font-size: 20px;
+        line-height: 125%;
+        color: black;
+    }
+}
+
+.teamimg {
+    margin: 45px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.button_viewteam {
+    background-color: black;
+    color: white;
+    padding: 11px 33px;
+    border-radius: 5px;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 125%;
+}
+
+.foot {
+    display: flex;
+    justify-content: space-between;
+    margin: 50px auto;
+
+    p {
+        font-weight: 400;
+        font-size: 20px;
+        line-height: 125%;
+        color: #212529;
+    }
+}
+
+@media (max-width: 375px) {
+    nav a {
+        display: none;
+    }
+
+    nav img {
+        display: flex;
+    }
+
+    .section1 {
+        flex-direction: column-reverse;
+    }
+
+    .section3 {
+        flex-direction: column-reverse;
+        gap: 30px;
+    }
+    .communication {
+        padding: 0;
+    }
+
+    .section4 {
+        flex-direction: column-reverse;
+        gap: 30px;
+    }
+
+    .work {
+        padding: 0;
+    }
+
+    .partnersimg {
+        flex-direction: column;
+    }
+
+    .teamimg {
+        flex-direction: column;
+    }
+
+    .foot p {
+        text-align: center;
+    }
+
+    .foot {
+        flex-direction: column;
+        gap: 20px;
+    }
+}

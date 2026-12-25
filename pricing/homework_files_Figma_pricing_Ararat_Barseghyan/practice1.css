@@ -1,0 +1,150 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+main {
+  padding: 64px;
+}
+
+.plans {
+  margin-top: 64px;
+  display: flex;
+  gap: 24px;
+}
+
+.pricing {
+  padding: 24px 20px;
+  flex: 1;
+  display: flex;
+  gap: 32px;
+  flex-direction: column;
+  border-radius: 12px;
+  box-shadow: 0.5px 0.5px 3px #1A1A1A14;
+}
+
+.pricing2 {
+  padding: 24px 20px;
+  flex: 1;
+  display: flex;
+  gap: 32px;
+  flex-direction: column;
+  border-radius: 12px;
+  border: 1px solid #3479E9;
+  background-color: #F2F7FF;
+}
+
+.top {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.divider {
+  border-bottom: 1px dashed gray;
+}
+
+.price h3 {
+  font-size: 30px;
+}
+.price {
+  display: flex;
+  align-items: baseline;
+  gap: 4px;
+}
+
+.start_btn {
+  min-height: 44px;
+  padding: 8.5px, 16px;
+  width: 100%;
+  border-radius: 12px;
+  border: 1px solid #1A1A1A14;
+  background-color: #1D1D20;
+  font-family: "Lato", sans-serif;
+  font-weight: 500;
+  font-size: large;
+  color: #FFFFFF;
+}
+
+.pricing2 button {
+  min-height: 44px;
+  padding: 8.5px, 16px;
+  width: 100%;
+  border-radius: 12px;
+  border: 1px solid #1A1A1A14;
+  background-color: #1559EA;
+  color: #FFFFFF;
+}
+
+h2 {
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700px;
+  font-style: normal;
+  text-align: center;
+  color: #1D1D20;
+  font-size: xxx-large;
+}
+
+.pricing2 h4 {
+  font-family: "Lato", sans-serif;
+  font-weight: 700;
+  font-size: medium;
+  color: #1559EA;
+}
+
+h4 {
+  font-family: "Lato", sans-serif;
+  font-weight: 700;
+  font-size: medium;
+  color: #1A1A1AB2;
+}
+
+h3 {
+  font-family: "DM Sans", sans-serif;
+  font-weight: 700px;
+  font-style: small;
+}
+
+.title {
+  display: block;
+  line-height: 1.3;
+}
+
+.titled {
+  font-family: "Quicksand", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 300;
+  font-style: normal;
+  text-align: center;
+  font-size: larger;
+  color: #1a1a1ab2;
+  margin-top: 20px;
+}
+
+p {
+  font-family: "Quicksand", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 300;
+  font-style: normal;
+  font-size: large;
+  color: #1a1a1ab2;
+  line-height: 1.4;
+}
+
+.list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.list li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-family: "Figtree", sans-serif;
+  font-weight: 500;
+  font-size: large;
+  color: #1A1A1A;
+}

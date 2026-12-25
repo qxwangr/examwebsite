@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>CV</title>
+</head>
+
+<body>
+    <header>
+        <h1 style="color:blue">CV info</h1>
+    </header>
+    <main>
+        <hr>
+        <section>
+            <h2>Personal Info</h2>
+            <form>
+                <label for="name">Name</label> <br>
+                <input id="name" placeholder="Name" required type="text" /> <br>
+                <label for="surname">Surname</label> <br>
+                <input id="surname" placeholder="Surname" required type="text" /> <br>
+                <label for="birthday">Birthday</label> <br>
+                <input id="year" placeholder="Year" required type="number" />
+                <select id="month">
+                    <option hidden>Select Month</option>
+                    <option>January</option>
+                    <option>February</option>
+                    <option>March</option>
+                    <option>April</option>
+                    <option>May</option>
+                    <option>June</option>
+                    <option>July</option>
+                    <option>August</option>
+                    <option>September</option>
+                    <option>October</option>
+                    <option>November</option>
+                    <option>December</option>
+                </select>
+                <input id="day" placeholder="Day" required type="number" /> <br>
+                <label><input name="gender" type="radio">Female</label>
+                <label><input name="gender" type="radio">Male</label><br><br>
+                <label for="email">Email</label> <br>
+                <input id="email" placeholder="Email" required type="email" /> <br>
+                <label for="number">Phone Number</label> <br>
+                <input id="number" placeholder="Phone Number" required type="number" /> <br><br>
+                <label for="password">Password</label> <br>
+                <input id="password" placeholder="Password" required type="password" /> <br><br>
+            </form>
+        </section>
+        <hr>
+        <section>
+            <form>
+                <h2>Education</h2>
+                <label for="eduinst">Educational Institution</label> <br>
+                <input id="eduinst" placeholder="e.g. Harward" required type="text" /> <br><br>
+                <label for="profession">Profession</label> <br>
+                <input id="profession" placeholder="Profession" required type="text" /> <br><br>
+                <label for="level">Education level</label> <br>
+                <select id="level">
+                    <option hidden>Select</option>
+                    <option>Higher/Tertiary</option>
+                    <option>Secondary</option>
+                    <option>Primary</option>
+                </select> <br><br>
+                <label for="eduyears">Years of Study</label> <br>
+                <input id="eduyears" placeholder="Years of Study" required type="number" /> <br><br>
+            </form>
+        </section>
+        <hr>
+        <section>
+            <form>
+                <h2>Experience</h2>
+                <label for="workplace">Previous Workplace</label> <br>
+                <input id="workplace" placeholder="e.g. 'Google Office'" required type="text" /> <br><br>
+                <label for="jobpost">Previous Job Post</label> <br>
+                <input id="jobpost" placeholder="e.g. 'Security Manager'" required type="text" /> <br><br>
+                <label for="expdescription">Job Experience Description</label> <br>
+                <textarea id="expdescription" cols="40" raws="10"></textarea><br><br>
+            </form>
+        </section>
+        <hr>
+        <section>
+            <form>
+                <h2>Skills</h2>
+                <label>Choose the skills that you have (at least 3)</label><br>
+                <input type="checkbox">Problem Solving<br>
+                <input type="checkbox">Programming<br>
+                <input type="checkbox">Fixing<br>
+                <input type="checkbox">Cleaning<br>
+                <input type="checkbox">Cooking<br>
+                <input type="checkbox">Serving<br>
+                <input type="checkbox">Other (write it below)<br>
+                <textarea rows="2" cols="20"></textarea><br><br>
+                <label for="status">Current Work Status</label><br>
+                <input name="status" id="status" type="radio">Have a Job<br>
+                <input name="status" id="status" type="radio">No Job<br><br>
+            </form>
+        </section>
+        <hr>
+        <section>
+            <form>
+                <h2>Extra Information</h2>
+                <label for="whyhere">Why do you want to work here?</label><br>
+                <textarea id="whyhere" cols="30" rows="6"></textarea><br><br>
+                <input id="agreement" type="checkbox">
+                <label for="agreement">Agree to the Privacy Policy.</label><br>
+            </form>
+        </section>
+        <hr>
+        <button type="submit">Submit</button>
+    </main>
+</body>
+
+</html>

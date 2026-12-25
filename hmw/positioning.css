@@ -1,0 +1,52 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    width: 500px;
+    height: 500px;
+    position: relative;
+}
+
+.circle1 {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    background-color: red;
+    position: absolute;
+    left: 100px;
+    top: 100px;
+}
+
+.circle2 {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    background-color: yellow;
+    position: absolute;
+    top: 150px;
+    left: 200px;
+    z-index: 2;
+}
+
+.rectangle1 {
+    width: 280px;
+    height: 150px;
+    background-color: blue;
+    position: absolute;
+    z-index: 1;
+    top: 230px;
+    left: 110px;
+}
+
+.rectangle2 {
+    width: 220px;
+    height: 120px;
+    background-color: green;
+    position: absolute;
+    z-index: 3;
+    top: 310px;
+    left: 200px;
+}

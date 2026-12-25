@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Furniro — Furniture &amp; Home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="container">
+    <header class="header">
+      <a class="brand" href="#home" aria-label="Furniro home"><img src="images/Meubel%20House_Logos-05.svg"
+          alt=""><span>Furniro</span></a>
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <a href="#range">Home</a><a href="#products">Shop</a><a href="#inspiration">About</a><a
+          href="#contact">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <a href="#products" aria-label="Browse product catalog"><img src="images/mdi_account-alert-outline.svg" alt="" width="28px"></a>
+        <a href="#contact" aria-label="Contact and account information"><img src="images/akar-icons_search.svg"
+            alt="" width="28px"></a>
+        <a href="#products" aria-label="Browse favorites"><img src="images/akar-icons_heart.svg" alt="" width="28px"></a>
+        <a href="#products" aria-label="Browse shop"><img src="images/ant-design_shopping-cart-outlined.svg" alt="" width="28px"></a>
+      </div>
+      <details class="mobile-menu">
+        <summary aria-label="Open navigation"><span class="menu-icon"></span><span class="menu-word">Menu</span>
+        </summary>
+        <nav aria-label="Mobile navigation"><a href="#home">Home</a><a href="#products">Shop</a><a
+            href="#inspiration">About</a><a href="#contact">Contact</a></nav>
+      </details>
+    </header>
+    <main id="home">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-card">
+          <p class="eyebrow">New arrival</p>
+          <h1 id="hero-title">Discover Our<br>New Collection</h1>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis.</p>
+          <a class="button" href="#products">Buy now</a>
+        </div>
+      </section>
+      <section class="section range" id="range">
+        <div class="section-heading">
+          <h2>Browse The Range</h2>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+        </div>
+        <div class="range-grid">
+          <a class="range-card" href="#products"><img src="images/Mask%20Group.png" alt="Soft neutral dining decor">
+            <h3>Dining</h3>
+          </a>
+          <a class="range-card" href="#products"><img src="images/Mask%20Group.png" alt="Neutral living room">
+            <h3>Living</h3>
+          </a>
+          <a class="range-card" href="#products"><img src="images/Mask%20Group-2.png"
+              alt="Warm bedroom textiles and wood">
+            <h3>Bedroom</h3>
+          </a>
+        </div>
+      </section>
+      <section class="section products" id="products">
+        <div class="section-heading">
+          <h2>Our Products</h2>
+        </div>
+        <div class="product-grid">
+          <article class="product-card" id="product-1" tabindex="0">
+            <div class="product-image"><img src="images/Mask%20Group.png" alt="Furniture product photo"></div>
+            <div class="product-info">
+              <h3>Syttherine</h3>
+              <p>Stylish cafe chair</p>
+              <div class="price"><strong>Rp 2.500.000</strong><del>Rp 3.500.000</del></div>
+            </div>
+
+            <div class="product-overlay">
+              <input class="action-check" type="checkbox" id="cart-1">
+              <label class="cart-button" for="cart-1"><span class="add-text">Add to cart</span><span
+                  class="added-text">Added to cart</span></label>
+              <div class="overlay-actions">
+                <a href="mailto:?subject=Furniro%20product&body=Product%201">↗ Share</a>
+                <input class="action-check" type="checkbox" id="compare-1">
+                <label for="compare-1">⇄ Compare</label>
+                <input class="action-check" type="checkbox" id="like-1">
+                <label for="like-1">♡ Like</label>
+              </div>
+            </div>
+          </article>
+          <article class="product-card" id="product-2" tabindex="0">
+            <div class="product-image"><img src="images/Mask%20Group-2.png" alt="Furniture product photo"></div>
+            <div class="product-info">
+              <h3>Leviosa</h3>
+              <p>Stylish cafe chair</p>
+              <div class="price"><strong>Rp 2.500.000</strong></div>
+            </div>
+
+            <div class="product-overlay">
+              <input class="action-check" type="checkbox" id="cart-2">
+              <label class="cart-button" for="cart-2"><span class="add-text">Add to cart</span><span
+                  class="added-text">Added to cart</span></label>
+              <div class="overlay-actions">
+                <a href="mailto:?subject=Furniro%20product&body=Product%202">↗ Share</a>
+                <input class="action-check" type="checkbox" id="compare-2">
+                <label for="compare-2">⇄ Compare</label>
+                <input class="action-check" type="checkbox" id="like-2">
+                <label for="like-2">♡ Like</label>
+              </div>
+            </div>
+          </article>
+          <article class="product-card" id="product-3" tabindex="0">
+            <div class="product-image"><img src="images/Mask%20Group.png" alt="Furniture product photo"></div>
+            <div class="product-info">
+              <h3>Lolito</h3>
+              <p>Luxury big sofa</p>
+              <div class="price"><strong>Rp 7.000.000</strong><del>Rp 14.000.000</del></div>
+            </div>
+
+            <div class="product-overlay">
+              <input class="action-check" type="checkbox" id="cart-3">
+              <label class="cart-button" for="cart-3"><span class="add-text">Add to cart</span><span
+                  class="added-text">Added to cart</span></label>
+              <div class="overlay-actions">
+                <a href="mailto:?subject=Furniro%20product&body=Product%203">↗ Share</a>
+                <input class="action-check" type="checkbox" id="compare-3">
+                <label for="compare-3">⇄ Compare</label>
+                <input class="action-check" type="checkbox" id="like-3">
+                <label for="like-3">♡ Like</label>
+              </div>
+            </div>
+          </article>
+          <article class="product-card" id="product-4" tabindex="0">
+            <div class="product-image"><img src="images/scandinavian-interior-mockup-wall-decal-background%201.png"
+                alt="Furniture product photo"></div>
+            <div class="product-info">
+              <h3>Respira</h3>
+              <p>Outdoor bar table and stool</p>
+              <div class="price"><strong>Rp 500.000</strong></div>
+            </div>
+
+            <div class="product-overlay">
+              <input class="action-check" type="checkbox" id="cart-4">
+              <label class="cart-button" for="cart-4"><span class="add-text">Add to cart</span><span
+                  class="added-text">Added to cart</span></label>
+              <div class="overlay-actions">
+                <a href="mailto:?subject=Furniro%20product&body=Product%204">↗ Share</a>
+                <input class="action-check" type="checkbox" id="compare-4">
+                <label for="compare-4">⇄ Compare</label>
+                <input class="action-check" type="checkbox" id="like-4">
+                <label for="like-4">♡ Like</label>
+              </div>
+            </div>
+          </article>
+          <article class="product-card" id="product-5" tabindex="0">
+            <div class="product-image"><img src="images/Mask%20Group-2.png" alt="Furniture product photo"></div>
+            <div class="product-info">
+              <h3>Grilo</h3>
+              <p>Night lamp</p>
+              <div class="price"><strong>Rp 1.500.000</strong></div>
+            </div>
+
+            <div class="product-overlay">
+              <input class="action-check" type="checkbox" id="cart-5">
+              <label class="cart-button" for="cart-5"><span class="add-text">Add to cart</span><span
+                  class="added-text">Added to cart</span></label>
+              <div class="overlay-actions">
+                <a href="mailto:?subject=Furniro%20product&body=Product%205">↗ Share</a>
+                <input class="action-check" type="checkbox" id="compare-5">
+                <label for="compare-5">⇄ Compare</label>
+                <input class="action-check" type="checkbox" id="like-5">
+                <label for="like-5">♡ Like</label>
+              </div>
+            </div>
+          </article>
+          <article class="product-card" id="product-6" tabindex="0">
+            <div class="product-image"><img src="images/scandinavian-interior-mockup-wall-decal-background%201.png"
+                alt="Furniture product photo"></div>
+            <div class="product-info">
+              <h3>Muggo</h3>
+              <p>Small mug</p>
+              <div class="price"><strong>Rp 150.000</strong></div>
+            </div>
+
+            <div class="product-overlay">
+              <input class="action-check" type="checkbox" id="cart-6">
+              <label class="cart-button" for="cart-6"><span class="add-text">Add to cart</span><span
+                  class="added-text">Added to cart</span></label>
+              <div class="overlay-actions">
+                <a href="mailto:?subject=Furniro%20product&body=Product%206">↗ Share</a>
+                <input class="action-check" type="checkbox" id="compare-6">
+                <label for="compare-6">⇄ Compare</label>
+                <input class="action-check" type="checkbox" id="like-6">
+                <label for="like-6">♡ Like</label>
+              </div>
+            </div>
+          </article>
+          <article class="product-card" id="product-7" tabindex="0">
+            <div class="product-image"><img src="images/Mask%20Group.png" alt="Furniture product photo"></div>
+            <div class="product-info">
+              <h3>Pingky</h3>
+              <p>Cute bed set</p>
+              <div class="price"><strong>Rp 7.000.000</strong><del>Rp 14.000.000</del></div>
+            </div>
+
+            <div class="product-overlay">
+              <input class="action-check" type="checkbox" id="cart-7">
+              <label class="cart-button" for="cart-7"><span class="add-text">Add to cart</span><span
+                  class="added-text">Added to cart</span></label>
+              <div class="overlay-actions">
+                <a href="mailto:?subject=Furniro%20product&body=Product%207">↗ Share</a>
+                <input class="action-check" type="checkbox" id="compare-7">
+                <label for="compare-7">⇄ Compare</label>
+                <input class="action-check" type="checkbox" id="like-7">
+                <label for="like-7">♡ Like</label>
+              </div>
+            </div>
+          </article>
+          <article class="product-card" id="product-8" tabindex="0">
+            <div class="product-image"><img src="images/Mask%20Group-2.png" alt="Furniture product photo"></div>
+            <div class="product-info">
+              <h3>Potty</h3>
+              <p>Minimalist flower pot</p>
+              <div class="price"><strong>Rp 500.000</strong></div>
+            </div>
+
+            <div class="product-overlay">
+              <input class="action-check" type="checkbox" id="cart-8">
+              <label class="cart-button" for="cart-8"><span class="add-text">Add to cart</span><span
+                  class="added-text">Added to cart</span></label>
+              <div class="overlay-actions">
+                <a href="mailto:?subject=Furniro%20product&body=Product%208">↗ Share</a>
+                <input class="action-check" type="checkbox" id="compare-8">
+                <label for="compare-8">⇄ Compare</label>
+                <input class="action-check" type="checkbox" id="like-8">
+                <label for="like-8">♡ Like</label>
+              </div>
+            </div>
+          </article>
+        </div>
+        <div class="center"><a class="button outline" href="#inspiration">Show more</a></div>
+      </section>
+      <section class="inspiration" id="inspiration">
+        <div class="inspiration-copy">
+          <h2>50+ Beautiful rooms inspiration</h2>
+          <p>Our designer already made a lot of beautiful prototipe of rooms that inspire you.</p><a class="button"
+            href="#gallery">Explore more</a>
+        </div>
+        <div class="room-gallery">
+          <figure><img src="images/Mask%20Group-2.png" alt="Inner Peace bedroom"></figure>
+          <figure><img src="images/Mask%20Group.png" alt="Bright dining room"></figure>
+        </div>
+      </section>
+      <section class="section social" id="gallery">
+        <div class="section-heading">
+          <p>Share your setup with</p>
+          <h2>#FurniroFurniture</h2>
+        </div>
+        <div class="mosaic">
+          <img src="images/Mask%20Group.png" alt="Interior inspiration 1">
+          <img src="images/scandinavian-interior-mockup-wall-decal-background%201.png" alt="Interior inspiration 2">
+          <img src="images/Mask%20Group-2.png" alt="Interior inspiration 3">
+          <img src="images/Mask%20Group.png" alt="Interior inspiration 4">
+          <img src="images/scandinavian-interior-mockup-wall-decal-background%201.png" alt="Interior inspiration 5">
+          <img src="images/Mask%20Group-2.png" alt="Interior inspiration 6">
+          <img src="images/scandinavian-interior-mockup-wall-decal-background%201.png" alt="Interior inspiration 7">
+          <img src="images/Mask%20Group.png" alt="Interior inspiration 8">
+          <img src="images/Mask%20Group-2.png" alt="Interior inspiration 9">
+        </div>
+      </section>
+    </main>
+    <footer id="contact">
+      <div class="footer-grid">
+        <div>
+          <h3>Furniro.</h3>
+          <p>400 University Drive, Suite 200<br>Coral Gables, FL 33134 USA</p>
+        </div>
+        <div>
+          <h4>Links</h4><a href="#home">Home</a><a href="#products">Shop</a><a href="#inspiration">About</a><a
+            href="#contact">Contact</a>
+        </div>
+        <div>
+          <h4>Help</h4><a href="#contact">Payment options</a><a href="#contact">Returns</a><a href="#contact">Privacy
+            policies</a>
+        </div>
+        <div class="newsletter">
+          <h4>Newsletter</h4>
+          <form action="mailto:hello@furniro.example" method="post" enctype="text/plain"><label class="visually-hidden"
+              for="email">Email address</label><input id="email" name="email" type="email"
+              placeholder="Enter Your Email Address" required><button type="submit">Subscribe</button></form>
+        </div>
+      </div>
+      <p class="copyright">2023 Furniro. All rights reserved</p>
+    </footer>
+  </div>
+</body>
+
+</html>

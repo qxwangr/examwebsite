@@ -1,0 +1,52 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.box {
+    height: 200px;
+    width: 500px;
+    background-color: blue;
+    border: 3px, solid, red;
+}
+.two {
+    height: 200px;
+    width: 500px;
+    background-color: purple;
+    border: 3px, solid, black;
+}
+
+.task {
+    padding: 12px;
+    margin: 10px;
+    width: 309px;
+    background-color: rgb(225, 114, 184);
+    border: 5px, solid, rgb(238, 20, 173);
+}
+
+.task button { 
+    font: 1em sans-serif;
+    font-family: "Kulim Park";
+    background-color: white;
+    width: 100%;
+    padding: 16px;
+}
+
+.kulim-park-extralight {
+  font-family: "Kulim Park", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+
+}
+
+.task h3{ font: 1em sans-serif;
+    font-family: "Kulim Park";
+    margin: 10px;
+    color: white;
+}
+
+p {
+    font-size: 20px;
+    line-height: 1.7;
+}

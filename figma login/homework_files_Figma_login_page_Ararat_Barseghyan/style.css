@@ -1,0 +1,176 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+button {
+  cursor: pointer;
+}
+
+@font-face {
+  font-family: "avenir";
+  src: url(Avenir-Light.otf);
+}
+
+main {
+  background-image: url("bg.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+
+.blur {
+  width: 100%;
+  min-height: 100dvh;
+  background-color: rgba(17, 17, 17, 0.25);
+  backdrop-filter: blur(4px);
+  padding: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.login {
+  position: relative;
+  max-width: 700px;
+  width: 100%;
+  padding: 40px 80px;
+  background-color: white;
+  border-radius: 24px;
+}
+
+.or {
+  display: flex;
+  align-items: center;
+  gap: 23px;
+}
+
+.gic {
+  border-bottom: 2px solid #66666640;
+  flex: 1;
+}
+
+h5 {
+  font-family: "avenir";
+  font-weight: 400;
+  font-size: 24px;
+  color: #666666;
+}
+
+.x {
+  position: absolute;
+  top: 32px;
+  right: 32px;
+}
+
+.top {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+}
+
+h3 {
+  font-family: "Poppins", sans-serif;
+  font-weight: 500;
+  font-size: 32px;
+  color: #333333;
+  margin: 10px;
+}
+
+.pfp {
+  width: 50px;
+  height: 50px;
+  background-color: #C4C4C4;
+  border-radius: 50%;
+  margin-bottom: 14px;
+}
+
+.text {
+
+  display: inline-flex;
+  gap: 3px;
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  color: #333333;
+  font-size: 16px;
+}
+
+.text a{
+  color: #333333;
+}
+
+.buttons {
+  margin: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.buttons button {
+  background-color: #FFFFFF;
+  border-radius: 40px;
+  width: 100%;
+  padding: 20px 5px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "avenir";
+  font-weight: 400;
+  font-size: 16px;
+  gap: 11px;
+  border: 1px solid #333333;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+input {
+  height: 56px;
+  border-radius: 12px;
+  border: 1px solid #66666659;
+  padding: 20px;
+  font-size: 20px;
+}
+
+label {
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  color: #666666;
+  margin: 24px 0 7px 0;
+}
+
+.bottom{
+  position: relative;
+}
+
+.see {
+  position: absolute;
+  right: 8px;
+  top: 127px;
+}
+
+.bottom a{
+  position: absolute;
+  right: 8px;
+  top: 220px;
+  color: #111111;
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+}
+
+.end {
+  width: 100%;
+  background-color: rgba(17, 17, 17, 1);
+  border-radius: 40px;
+  color: #FFFFFF;
+  font-family: "Poppins", sans-serif;
+  font-weight: 500;
+  font-size: 18px;
+  padding: 15px;
+  margin: 40px auto 0;
+}
